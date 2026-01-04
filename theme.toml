@@ -198,8 +198,7 @@ is = "exec"
 name = "*"
 
 [flavor]
-dark = "monokai-vibrant"
-light = "monokai-vibrant"
+dark = "everforest-medium"
 
 [mgr.border_style]
 fg = "#505557"

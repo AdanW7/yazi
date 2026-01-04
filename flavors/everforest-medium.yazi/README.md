@@ -3,14 +3,8 @@
 </div>
 
 <h3 align="center">
-	Flavor for <a href="https://github.com/sxyazi/yazi">Yazi</a>
+	Example Flavor for <a href="https://github.com/sxyazi/yazi">Yazi</a>
 </h3>
-
-## Monokai Vibrant
-I like Monokai. I like Monokai with vibrant colors and minimal styling even more. Borders are only slightly visible. Kept a lot of things plain white to counteract the colorfulness.
-
-## Theme
-Monokai Vibrant Theme based on jonotansberg "tweaked Monokai Dark Soda" .tmTheme. https://github.com/jonatansberg/Monokai-Dark-Soda.tmTheme
 
 ## 👀 Preview
 
@@ -18,10 +12,14 @@ Monokai Vibrant Theme based on jonotansberg "tweaked Monokai Dark Soda" .tmTheme
 
 ## 🎨 Installation
 
-<!-- Please replace "username/example" with your repository name. -->
+```bash
+ya pkg add Chromium-3-Oxide/everforest-medium
+```
+
+Or:
 
 ```bash
-ya pack -a sanjinso/monokai-vibrant
+ya pack -a Chromium-3-Oxide/everforest-medium
 ```
 
 ## ⚙️ Usage
@@ -30,7 +28,14 @@ Add the these lines to your `theme.toml` configuration file to use it:
 
 ```toml
 [flavor]
-use = "monokai-vibrant"
+dark = "everforest-medium"
+```
+
+For Yazi versions before 0.4:
+
+```toml
+[flavor]
+use = "everforest-medium"
 ```
 
 ## 📜 License
