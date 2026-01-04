@@ -1,0 +1,258 @@
+[[filetype.rules]]
+fg = "#FFD945"
+mime = "image/*"
+
+[[filetype.rules]]
+fg = "#eb5086"
+mime = "{audio,video}/*"
+
+[[filetype.rules]]
+fg = "#FF3F4F"
+mime = "application/{,g}zip"
+
+[[filetype.rules]]
+fg = "#FF3F4F"
+mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}"
+
+[[filetype.rules]]
+fg = "#24b3f0"
+mime = "application/{pdf,doc,rtf,vnd.*}"
+
+[[filetype.rules]]
+fg = "#f2d75e"
+is = "exec"
+name = "*.sh"
+
+[[filetype.rules]]
+fg = "#f26fe1"
+name = "*.sh"
+
+[[filetype.rules]]
+fg = "#FF3F4F"
+name = "*.tar"
+
+[[filetype.rules]]
+fg = "#FF3F4F"
+name = "*.xz"
+
+[[filetype.rules]]
+fg = "#007aff"
+name = "*.dmg"
+
+[[filetype.rules]]
+fg = "#a80030"
+name = "*.deb"
+
+[[filetype.rules]]
+fg = "#ee0000"
+name = "*.rpm"
+
+[[filetype.rules]]
+fg = "#F7A41D"
+name = "*.zig"
+
+[[filetype.rules]]
+fg = "#9976bf"
+name = "*.{h,hpp}"
+
+[[filetype.rules]]
+fg = "#6c9cf8"
+name = "*.{c,cpp}"
+
+[[filetype.rules]]
+fg = "#3776ab"
+name = "*.py"
+
+[[filetype.rules]]
+fg = "#ce422b"
+name = "*.rs"
+
+[[filetype.rules]]
+fg = "#f7df1e"
+name = "*.js"
+
+[[filetype.rules]]
+fg = "#3178c6"
+name = "*.ts"
+
+[[filetype.rules]]
+fg = "#00add8"
+name = "*.go"
+
+[[filetype.rules]]
+fg = "#ed8b00"
+name = "*.java"
+
+[[filetype.rules]]
+fg = "#cc342d"
+name = "*.rb"
+
+[[filetype.rules]]
+fg = "#777bb4"
+name = "*.php"
+
+[[filetype.rules]]
+fg = "#fa7343"
+name = "*.swift"
+
+[[filetype.rules]]
+fg = "#7f52ff"
+name = "*.kt"
+
+[[filetype.rules]]
+fg = "#7ebae4"
+name = "*.nix"
+
+[[filetype.rules]]
+fg = "#e34f26"
+name = "*.{html,htm}"
+
+[[filetype.rules]]
+fg = "#1572b6"
+name = "*.css"
+
+[[filetype.rules]]
+fg = "#654ff0"
+name = "*.wasm"
+
+[[filetype.rules]]
+fg = "#ffd500"
+name = "*.{json,jsonc}"
+
+[[filetype.rules]]
+fg = "#cb171e"
+name = "*.{yml,yaml}"
+
+[[filetype.rules]]
+fg = "#9c4221"
+name = "*.toml"
+
+[[filetype.rules]]
+fg = "#0060ac"
+name = "*.xml"
+
+[[filetype.rules]]
+fg = "#6c7086"
+name = "*.lock"
+
+[[filetype.rules]]
+fg = "#217346"
+name = "*.csv"
+
+[[filetype.rules]]
+fg = "#6c7086"
+name = "*.log"
+
+[[filetype.rules]]
+fg = "#d4af37"
+name = "*.ini"
+
+[[filetype.rules]]
+fg = "#d4af37"
+name = "*.conf"
+
+[[filetype.rules]]
+fg = "#083fa1"
+name = "*.{md,markdown}"
+
+[[filetype.rules]]
+fg = "#89e051"
+name = "*.txt"
+
+[[filetype.rules]]
+fg = "#3d6117"
+name = "*.tex"
+
+[[filetype.rules]]
+fg = "#427819"
+name = "Makefile"
+
+[[filetype.rules]]
+fg = "#2496ed"
+name = "Dockerfile*"
+
+[[filetype.rules]]
+fg = "#064f8c"
+name = "*.cmake"
+
+[[filetype.rules]]
+fg = "#ecd53f"
+name = ".env*"
+
+[[filetype.rules]]
+fg = "#f14e32"
+name = ".git*"
+
+[[filetype.rules]]
+fg = "#5de6a8"
+name = "*/"
+
+[[filetype.rules]]
+fg = "#FF3F4F"
+is = "orphan"
+name = "*"
+
+[[filetype.rules]]
+fg = "#f2d75e"
+is = "exec"
+name = "*"
+
+[flavor]
+dark = "monokai-vibrant"
+light = "monokai-vibrant"
+
+[mgr.border_style]
+fg = "#505557"
+
+[mode.normal_alt]
+bg = "#505557"
+fg = "#5de6a8"
+
+[mode.normal_main]
+bg = "#5de6a8"
+bold = true
+fg = "#505557"
+
+[mode.select_alt]
+bg = "#505557"
+fg = "#FF6961"
+
+[mode.select_main]
+bg = "#FF6961"
+bold = true
+fg = "#505557"
+
+[mode.unset_alt]
+bg = "#505557"
+fg = "red"
+
+[mode.unset_main]
+bg = "red"
+bold = true
+fg = "#505557"
+
+[status.sep_left]
+close = ""
+open = ""
+
+[status.sep_right]
+close = ""
+open = ""
+
+[tabs.active]
+bg = "#f2b5a7"
+bold = true
+fg = "#505557"
+underline = true
+
+[tabs.inactive]
+bg = "#505557"
+fg = "#f2b5a7"
+
+[tabs.sep_inner]
+close = ""
+open = ""
+
+[tabs.sep_outer]
+close = ""
+open = ""
