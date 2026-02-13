@@ -1,5 +1,17 @@
-[plugin]
-deps = []
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "88990a6"
+hash = "260e6c9506b3e43c28c40ad4331076a2"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "88990a6"
+hash = "b16b6e08085a3dfec72335415e4c83ed"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-enter"
+rev = "88990a6"
+hash = "c3f5c63722344045822f121efe2d2553"
 
 [[flavor.deps]]
 use = "Chromium-3-Oxide/everforest-medium"

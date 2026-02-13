@@ -24,9 +24,16 @@ ueberzug_scale = 1
 wrap = "yes"
 
 [opener]
+play = [
+  { run = "mpv %s", orphan = true, for = "unix" },
+  { run = '"C:\Program Files\mpv.exe" %s', orphan = true, for = "windows" }
+]
 edit = [
-  {run = "%EDITOR% %*", orphan = true, for = "windows"},
-  # {run = "%EDITOR% %*",block = true, for = "windows"},
+  { run = "$EDITOR %s", block = true, for = "unix" },
+  { run = "%EDITOR% %s", block = true, for = "windows" },
+]
+open = [
+  { run = "xdg-open %s", desc = "Open" },
 ]
 
 [open]
@@ -45,3 +52,14 @@ rules = [
   {mime = "*.js", use = "edit"},
   {mime = "application/json", use = "edit"},
 ]
+
+
+[[plugin.prepend_fetchers]]
+id  = "git"
+url = "*"
+run = "git"
+
+[[plugin.prepend_fetchers]]
+id  = "git"
+url = "*/"
+run = "git"
