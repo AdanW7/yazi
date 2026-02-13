@@ -13,7 +13,32 @@ use = "yazi-rs/plugins:smart-enter"
 rev = "88990a6"
 hash = "c3f5c63722344045822f121efe2d2553"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-filter"
+rev = "88990a6"
+hash = "4b894a2aa103f8f9834af5200f2e1c03"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "88990a6"
+hash = "e24c3fe3f4e8eadb66f9cd41da6c9e58"
+
 [[flavor.deps]]
 use = "Chromium-3-Oxide/everforest-medium"
 rev = "0158f0f"
 hash = "a7c36abf0b13289aceb1c20a17c6a63e"
+
+[[flavor.deps]]
+use = "dangooddd/kanagawa"
+rev = "04985d1"
+hash = "7186c991e65b986b96a245e517a952bd"
+
+[[flavor.deps]]
+use = "tomer-ben-david/neon"
+rev = "50f2e60"
+hash = "85ec44f8318e2f20233c6a3470c5ac47"
+
+[[flavor.deps]]
+use = "ZimCodes/yazi-flavors:obsidian-glow"
+rev = "20480a1"
+hash = "2fbb090d6e740d86611c4551ed45eedf"

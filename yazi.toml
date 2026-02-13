@@ -37,21 +37,6 @@ open = [
 ]
 
 [open]
-rules = [
-  {mime = "*.txt", use = "edit"},
-  {mime = "*.tml", use = "edit"},
-  {mime = "*.toml", use = "edit"},
-  {mime = "*.lua", use = "edit"},
-  {mime = "*.py", use = "edit"},
-  {mime = "*.ipynb", use = "edit"},
-  {mime = "*.yml", use = "edit"},
-  {mime = "*.yaml", use = "edit"},
-  {mime = "*.md", use = "edit"},
-  {mime = "*.html", use = "edit"},
-  {mime = "*.json", use = "edit"},
-  {mime = "*.js", use = "edit"},
-  {mime = "application/json", use = "edit"},
-]
 
 
 [[plugin.prepend_fetchers]]
